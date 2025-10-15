@@ -1,0 +1,9 @@
+{
+  "algorithm": "Vigenere-like-block",
+  "mode": "ECB",
+  "key": "76033",
+  "block_size": 5,
+  "iv": null,
+  "padding": "PKCS7-like",
+  "timestamp_iso": "2025-10-15T01:51:23.701319Z"
+}
